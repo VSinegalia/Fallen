@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FalleN</title>
+</head>
+<body>
+
+  <h1>FalleN</h1>
+  <p>Gabriel Toledo — AWPer, IGL e Lenda Brasileira do CS</p>
+
+  <hr>
+
+  <h2>Quem é</h2>
+  <p>
+    Gabriel "FalleN" Toledo é o maior jogador de Counter-Strike da história do Brasil.
+    Nascido em São Paulo em 1991, ele foi o responsável por colocar o Brasil no mapa
+    do CS mundial, vencendo dois Majors em 2016 e chegando ao número 1 do ranking global.
+  </p>
+
+  <h2>Números</h2>
+  <ul>
+    <li>2× Majors vencidos</li>
+    <li>#1 Ranking Mundial em 2016</li>
+    <li>+15 Anos de Carreira</li>
+    <li>Rating médio de 1.15</li>
+  </ul>
+
+  <h2>Informações Pessoais</h2>
+  <table border="1">
+    <tr><th>Campo</th><th>Informação</th></tr>
+    <tr><td>Nome completo</td><td>Gabriel Sguario Toledo</td></tr>
+    <tr><td>Nickname</td><td>FalleN</td></tr>
+    <tr><td>Data de nascimento</td><td>25 de maio de 1991</td></tr>
+    <tr><td>Naturalidade</td><td>São Paulo, Brasil</td></tr>
+    <tr><td>Nacionalidade</td><td>Brasileira</td></tr>
+    <tr><td>Função no time</td><td>AWPer e In-Game Leader (IGL)</td></tr>
+    <tr><td>Time atual</td><td>FURIA Esports</td></tr>
+    <tr><td>Times anteriores</td><td>SK Gaming, Luminosity, MiBR, Team Liquid</td></tr>
+    <tr><td>Jogo principal</td><td>Counter-Strike 2 (CS2)</td></tr>
+    <tr><td>Anos ativo</td><td>2005 – presente</td></tr>
+    <tr><td>Majors vencidos</td><td>2 (MLG Columbus 2016 e ESL Cologne 2016)</td></tr>
+    <tr><td>Apelido</td><td>O Padrinho / The Godfather</td></tr>
+  </table>
+
+  <h2>Títulos Principais</h2>
+  <table border="1">
+    <tr><th>Torneio</th><th>Ano</th><th>Time</th></tr>
+    <tr><td>Major — MLG Columbus</td><td>2016</td><td>SK Gaming</td></tr>
+    <tr><td>Major — ESL One Cologne</td><td>2016</td><td>SK Gaming</td></tr>
+    <tr><td>ESL Pro League Season 3</td><td>2016</td><td>SK Gaming</td></tr>
+    <tr><td>IEM Katowice</td><td>2017</td><td>SK Gaming</td></tr>
+    <tr><td>DreamHack Masters Las Vegas</td><td>2017</td><td>SK Gaming</td></tr>
+    <tr><td>ECS Season 3</td><td>2017</td><td>SK Gaming</td></tr>
+  </table>
+
+  <h2>Linha do Tempo</h2>
+  <ul>
+    <li><strong>2005</strong> — Começa no CS 1.6 competitivo no Brasil</li>
+    <li><strong>2012</strong> — Transição para o CS:GO</li>
+    <li><strong>2015</strong> — Forma o squad da Luminosity Gaming</li>
+    <li><strong>2016</strong> — Vence 2 Majors pelo SK Gaming. Brasil #1 do mundo</li>
+    <li><strong>2019</strong> — Representa o Brasil pela MiBR</li>
+    <li><strong>2023</strong> — Junta-se à FURIA Esports na era do CS2</li>
+  </ul>
+
+  <blockquote>
+    "Eu nunca me rendi. Nunca vou me render. Isso é o que me faz ser quem eu sou."
+    <br><strong>— FalleN</strong>
+  </blockquote>
+
+  <h2>Envie sua Opinião sobre o FalleN</h2>
+  <form onsubmit="enviarForm(event)">
+    <label>Seu nome:<br>
+      <input type="text" name="nome" placeholder="Ex: João Silva" required/>
+    </label><br><br>
+
+    <label>Seu e-mail:<br>
+      <input type="email" name="email" placeholder="Ex: joao@email.com" required/>
+    </label><br><br>
+
+    <label>FalleN é seu jogador favorito?<br>
+      <select name="favorito">
+        <option value="">Selecione...</option>
+        <option value="sim">Sim, é o melhor!</option>
+        <option value="top3">Está no meu top 3</option>
+        <option value="nao">Não, mas respeito muito</option>
+        <option value="outro">Prefiro outro jogador</option>
+      </select>
+    </label><br><br>
+
+    <label>Qual foi o melhor momento da carreira dele?<br>
+      <select name="momento">
+        <option value="">Selecione...</option>
+        <option value="mlg">Major MLG Columbus 2016</option>
+        <option value="cologne">Major ESL Cologne 2016</option>
+        <option value="furia">Entrada na FURIA 2023</option>
+        <option value="outro">Outro momento</option>
+      </select>
+    </label><br><br>
+
+    <label>Nota para o FalleN (1 a 10):<br>
+      <input type="number" name="nota" min="1" max="10" placeholder="Ex: 10"/>
+    </label><br><br>
+
+    <label>Deixe uma mensagem:<br>
+      <textarea name="mensagem" rows="4" cols="50" placeholder="Escreva aqui..."></textarea>
+    </label><br><br>
+
+    <button type="submit">Enviar Opinião</button>
+    <p id="msg-sucesso" style="display:none;">✔ Opinião enviada com sucesso! Obrigado.</p>
+  </form>
+
+  <h2>Legado</h2>
+  <p>
+    FalleN não é lenda só pelos títulos. Ele abriu as portas do cenário internacional
+    para o Brasil inteiro, criou academias de CS e inspirou uma geração inteira de jogadores.
+    Todo BR que joga CS hoje deve algo a ele.
+  </p>
+
+  <hr>
+  <p>Tributo a Gabriel "FalleN" Toledo</p>
+
+  <script>
+    function enviarForm(e) {
+      e.preventDefault();
+      document.getElementById('msg-sucesso').style.display = 'block';
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
