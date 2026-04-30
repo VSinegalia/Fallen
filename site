@@ -4,6 +4,112 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>FalleN</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    h1 {
+      color: #1a1a1a;
+      border-bottom: 3px solid #e67e00;
+      padding-bottom: 10px;
+    }
+
+    h2 {
+      color: #e67e00;
+      margin-top: 30px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #ccc;
+      margin: 20px 0;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    ul {
+      line-height: 2;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th {
+      background-color: #e67e00;
+      color: white;
+      padding: 10px;
+      text-align: left;
+    }
+
+    td {
+      padding: 8px 10px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f0f0f0;
+    }
+
+    blockquote {
+      border-left: 4px solid #e67e00;
+      margin: 20px 0;
+      padding: 10px 20px;
+      background-color: #fff8f0;
+      font-style: italic;
+    }
+
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 4px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 16px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    button {
+      background-color: #e67e00;
+      color: white;
+      padding: 10px 24px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #cc6e00;
+    }
+
+    #msg-sucesso {
+      color: green;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
 
@@ -28,7 +134,7 @@
   </ul>
 
   <h2>Informações Pessoais</h2>
-  <table border="1">
+  <table>
     <tr><th>Campo</th><th>Informação</th></tr>
     <tr><td>Nome completo</td><td>Gabriel Sguario Toledo</td></tr>
     <tr><td>Nickname</td><td>FalleN</td></tr>
@@ -45,7 +151,7 @@
   </table>
 
   <h2>Títulos Principais</h2>
-  <table border="1">
+  <table>
     <tr><th>Torneio</th><th>Ano</th><th>Time</th></tr>
     <tr><td>Major — MLG Columbus</td><td>2016</td><td>SK Gaming</td></tr>
     <tr><td>Major — ESL One Cologne</td><td>2016</td><td>SK Gaming</td></tr>
@@ -72,15 +178,15 @@
 
   <h2>Envie sua Opinião sobre o FalleN</h2>
   <form onsubmit="enviarForm(event)">
-    <label>Seu nome:<br>
+    <label>Seu nome:
       <input type="text" name="nome" placeholder="Ex: João Silva" required/>
-    </label><br><br>
+    </label>
 
-    <label>Seu e-mail:<br>
+    <label>Seu e-mail:
       <input type="email" name="email" placeholder="Ex: joao@email.com" required/>
-    </label><br><br>
+    </label>
 
-    <label>FalleN é seu jogador favorito?<br>
+    <label>FalleN é seu jogador favorito?
       <select name="favorito">
         <option value="">Selecione...</option>
         <option value="sim">Sim, é o melhor!</option>
@@ -88,9 +194,9 @@
         <option value="nao">Não, mas respeito muito</option>
         <option value="outro">Prefiro outro jogador</option>
       </select>
-    </label><br><br>
+    </label>
 
-    <label>Qual foi o melhor momento da carreira dele?<br>
+    <label>Qual foi o melhor momento da carreira dele?
       <select name="momento">
         <option value="">Selecione...</option>
         <option value="mlg">Major MLG Columbus 2016</option>
@@ -98,15 +204,15 @@
         <option value="furia">Entrada na FURIA 2023</option>
         <option value="outro">Outro momento</option>
       </select>
-    </label><br><br>
+    </label>
 
-    <label>Nota para o FalleN (1 a 10):<br>
+    <label>Nota para o FalleN (1 a 10):
       <input type="number" name="nota" min="1" max="10" placeholder="Ex: 10"/>
-    </label><br><br>
+    </label>
 
-    <label>Deixe uma mensagem:<br>
-      <textarea name="mensagem" rows="4" cols="50" placeholder="Escreva aqui..."></textarea>
-    </label><br><br>
+    <label>Deixe uma mensagem:
+      <textarea name="mensagem" rows="4" placeholder="Escreva aqui..."></textarea>
+    </label>
 
     <button type="submit">Enviar Opinião</button>
     <p id="msg-sucesso" style="display:none;">✔ Opinião enviada com sucesso! Obrigado.</p>
